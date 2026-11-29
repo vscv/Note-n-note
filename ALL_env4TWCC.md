@@ -1,14 +1,9 @@
----
-
 # 登入節點 可以直接載入singularity使用
 
 ```bash
 module load singularity
 singularity pull meeting_base.sif docker://vllm/vllm-openai:latest
 ```
-
-
----
 
 # Slurm 排程主機 🛫🛫🛫
 
